@@ -1,0 +1,12 @@
+.build/
+**/.build/
+
+# Local secrets for device credentials/API keys
+secrets.h
+
+# Arduino CLI and build artifacts
+*.elf
+*.bin
+*.map
+*.hex
+*.tmp
